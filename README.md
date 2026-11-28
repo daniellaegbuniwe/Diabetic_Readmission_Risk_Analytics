@@ -57,7 +57,7 @@ The raw dataset contains **101,766 inpatient hospital stays** across 50 variable
 | **Final Analysis Dataset** | **101,766** | **-2,423** | **99,343** | **100% verified encounter dataset ready for Power BI modeling.** |
 
 ### Summary of Core Analytical Variables
-*To keep the data model fast and uncluttered, **26 active fields** were retained for reporting and **28 unused/sparse fields** (such as `weight`, `payer_code`, and individual drug dosage columns) were hidden. Full column-level audit rules and definitions are documented in [`Data_Cleaning_Log_Daniella_Egbuniwe.xlsx`](./Data_Cleaning_Log_and_Dictionary.xlsx).*
+*To keep the data model fast and uncluttered, **26 active fields** were retained for reporting and **28 unused/sparse fields** (such as `weight`, `payer_code`, and individual drug dosage columns) were hidden. Full column-level audit rules and definitions are documented in [`Data_Cleaning_Log_and Data_Dictionary.xlsx`](./Data_Cleaning_Log_and_Dictionary.xlsx).*
 
 | Field Name | Type | Description & Analytical Role |
 | :--- | :--- | :--- |
@@ -177,7 +177,7 @@ Required Care Coordinators (FTE) = DIVIDE([Weekly Coordination Hours], 35, 0)
 
 * [`README.md`](./README.md) — Executive summary, visual walkthrough, methodology, and recommendations
 * [`Executive_Recommendation_Memo_Daniella_Egbuniwe.docx`](./Executive_Recommendation_Memo_Daniella_Egbuniwe.docx) — One-page executive memo for the VP of Population Health
-* [`Data_Cleaning_Log_Daniella_Egbuniwe.xlsx`](./Data_Cleaning_Log_and_Dictionary.xlsx) — Full Power Query transformation audit and complete 54-field data dictionary
+* [`Data_Cleaning_Log_and_Data_Dictionary.xlsx`](./Data_Cleaning_Log_and_Dictionary.xlsx) — Full Power Query transformation audit and complete 54-field data dictionary
 * [`images/dashboard_page1_risk_identification.png`](images/dashboard_page1_risk_identification.png) — Page 1 Power BI dashboard preview
 * [`images/dashboard_page2_staffing_model.png`](images/dashboard_page2_staffing_model.png) — Page 2 Power BI staffing simulator preview
 * 🔗 **[Live Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzdiZTQ0OTItMWRkZi00ZDJmLWI1NjktMzEzNGQ1NDQ1Njc4IiwidCI6IjZmOTk4NzA1LTMzMGUtNDk4Yi1hZmEwLTJkN2ZjM2M3MTg2YSJ9)**
