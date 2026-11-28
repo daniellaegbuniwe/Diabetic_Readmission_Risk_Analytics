@@ -17,7 +17,7 @@ By analyzing **99,343 eligible hospital stays** across 130 U.S. hospitals, I bui
 * **Staffing Impact:** Focusing outreach exclusively on High-Risk discharges reduces care-coordination staffing demand by **~44%** compared to universal follow-up—requiring **7.67 FTEs** (vs. **13.6 FTEs**) at 15 minutes per patient, or **23.0 FTEs** (vs. **40.9 FTEs**) for extended 45-minute post-discharge case management.
 
 🔗 **[Explore the Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzdiZTQ0OTItMWRkZi00ZDJmLWI1NjktMzEzNGQ1NDQ1Njc4IiwidCI6IjZmOTk4NzA1LTMzMGUtNDk4Yi1hZmEwLTJkN2ZjM2M3MTg2YSJ9)**  
-📄 **[View Full Data Cleaning Log & Data Dictionary](./Data_Cleaning_Log_Daniella_Egbuniwe.xlsx)**  
+📄 **[View Full Data Cleaning Log & Data Dictionary](./Data_Cleaning_Log_and_Dictionary.xlsx)**  
 📝 **[Read the One-Page Executive Memo](./Executive_Recommendation_Memo_Daniella_Egbuniwe.docx)**  
 
 ### 📊 Page 1: 30-Day Readmission Risk Identification
@@ -57,7 +57,7 @@ The raw dataset contains **101,766 inpatient hospital stays** across 50 variable
 | **Final Analysis Dataset** | **101,766** | **-2,423** | **99,343** | **100% verified encounter dataset ready for Power BI modeling.** |
 
 ### Summary of Core Analytical Variables
-*To keep the data model fast and uncluttered, **26 active fields** were retained for reporting and **28 unused/sparse fields** (such as `weight`, `payer_code`, and individual drug dosage columns) were hidden. Full column-level audit rules and definitions are documented in [`Data_Cleaning_Log_Daniella_Egbuniwe.xlsx`](./Data_Cleaning_Log_Daniella_Egbuniwe.xlsx).*
+*To keep the data model fast and uncluttered, **26 active fields** were retained for reporting and **28 unused/sparse fields** (such as `weight`, `payer_code`, and individual drug dosage columns) were hidden. Full column-level audit rules and definitions are documented in [`Data_Cleaning_Log_Daniella_Egbuniwe.xlsx`](./Data_Cleaning_Log_and_Dictionary.xlsx).*
 
 | Field Name | Type | Description & Analytical Role |
 | :--- | :--- | :--- |
@@ -177,7 +177,7 @@ Required Care Coordinators (FTE) = DIVIDE([Weekly Coordination Hours], 35, 0)
 
 * [`README.md`](./README.md) — Executive summary, visual walkthrough, methodology, and recommendations
 * [`Executive_Recommendation_Memo_Daniella_Egbuniwe.docx`](./Executive_Recommendation_Memo_Daniella_Egbuniwe.docx) — One-page executive memo for the VP of Population Health
-* [`Data_Cleaning_Log_Daniella_Egbuniwe.xlsx`](./Data_Cleaning_Log_Daniella_Egbuniwe.xlsx) — Full Power Query transformation audit and complete 54-field data dictionary
+* [`Data_Cleaning_Log_Daniella_Egbuniwe.xlsx`](./Data_Cleaning_Log_and_Dictionary.xlsx) — Full Power Query transformation audit and complete 54-field data dictionary
 * [`images/dashboard_page1_risk_identification.png`](images/dashboard_page1_risk_identification.png) — Page 1 Power BI dashboard preview
 * [`images/dashboard_page2_staffing_model.png`](images/dashboard_page2_staffing_model.png) — Page 2 Power BI staffing simulator preview
 * 🔗 **[Live Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzdiZTQ0OTItMWRkZi00ZDJmLWI1NjktMzEzNGQ1NDQ1Njc4IiwidCI6IjZmOTk4NzA1LTMzMGUtNDk4Yi1hZmEwLTJkN2ZjM2M3MTg2YSJ9)**
